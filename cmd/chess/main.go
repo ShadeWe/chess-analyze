@@ -11,7 +11,7 @@ import (
 )
 
 const (
-	pgnPath = "tests/data/game.pgn"
+	pgnPath = "tests/data/default.pgn"
 )
 
 func main() {
